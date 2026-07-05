@@ -23,10 +23,10 @@ The dashboard refreshes automatically as new transactions are recorded in Odoo, 
 
 #Technologies Used:
 
-Odoo ERP
-PostgreSQL
-Grafana
-SQL
+- Odoo ERP
+- PostgreSQL
+- Grafana
+- SQL
 
 #KPIs:
 
